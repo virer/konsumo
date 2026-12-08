@@ -1375,5 +1375,37 @@
     "category": "electricity",
     "electricity_day": 19445,
     "electricity_night": 24031
+  },
+  {
+    "date": "2026-11-17T00:00:00Z",
+    "category": "fuel",
+    "gasoline": 1420
+  },
+  {
+    "date": "2026-11-17T00:00:00Z",
+    "category": "water",
+    "water": 1057
+  },
+  {
+    "date": "2026-11-17T00:00:00Z",
+    "category": "electricity",
+    "electricity_day": 19515,
+    "electricity_night": 24150
+  },
+  {
+    "date": "2026-11-29T00:00:00Z",
+    "category": "electricity",
+    "electricity_day": 19580,
+    "electricity_night": 24250
+  },
+  {
+    "date": "2026-11-29T00:00:00Z",
+    "category": "water",
+    "water": 1062
+  },
+  {
+    "date": "2026-11-29T00:00:00Z",
+    "category": "fuel",
+    "gasoline": 1300
   }
 ]
